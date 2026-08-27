@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-cloud-white: #FFFDF7;
+	--color-bubblegum: #FF6FA5;
+	--color-sky-pop: #4CC9F0;
+	--color-sunshine: #FFD23F;
+	--color-grape: #7B2CBF;
+	--color-ink-navy: #1B1B3A;
+
+	--font-display: 'Baloo 2', cursive;
+	--font-body: 'Nunito', sans-serif;
+}
+
+body {
+	font-family: var(--font-body);
+	background-color: var(--color-cloud-white);
+	color: var(--color-ink-navy);
+	transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: var(--font-display);
+}
+
+:root.dark body {
+	background-color: #1a1a2e !important;
+	color: #e0e0f0 !important;
+}
+
+:root.dark .bg-cloud-white {
+	background-color: #1a1a2e !important;
+}
+
+:root.dark .text-ink-navy {
+	color: #e0e0f0 !important;
+}
+
+:root.dark .text-grape {
+	color: #a855f7 !important;
+}
+
+:root.dark .bg-white {
+	background-color: #262640 !important;
+}
+
+:root.dark .border-ink-navy {
+	border-color: #3a3a5c !important;
+}
+
+:root.dark .border-ink-navy\/20 {
+	border-color: rgba(58, 58, 92, 0.5) !important;
+}
+
+:root.dark .border-ink-navy\/10 {
+	border-color: rgba(58, 58, 92, 0.3) !important;
+}
+
+:root.dark .text-ink-navy\/60 {
+	color: rgba(224, 224, 240, 0.6) !important;
+}
+
+:root.dark .text-ink-navy\/40 {
+	color: rgba(224, 224, 240, 0.4) !important;
+}
+
+:root.dark .text-ink-navy\/30 {
+	color: rgba(224, 224, 240, 0.3) !important;
+}
+
+:root.dark .text-ink-navy\/70 {
+	color: rgba(224, 224, 240, 0.7) !important;
+}
+
+:root.dark .bg-ink-navy\/5 {
+	background-color: rgba(58, 58, 92, 0.15) !important;
+}
+
+:root.dark input,
+:root.dark textarea {
+	background-color: #2a2a48;
+	color: #e0e0f0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
