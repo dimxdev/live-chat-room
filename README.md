@@ -274,4 +274,3 @@ Output yang diharapkan:
 *Powered by Bun 🐰 + ElysiaJS + SvelteKit + Drizzle ORM*
 
 </div>
-# live-chat-room

@@ -50,7 +50,7 @@
 				placeholder="Masukkan nama dulu..."
 				class="w-full px-4 py-3 rounded-2xl border-2 border-ink-navy/20 focus:border-grape focus:outline-none focus-visible:ring-2 focus-visible:ring-grape/50 text-lg transition-colors"
 			/>
-		</div>
+		</div> 
 
 		<!-- Buat room baru -->
 		<div

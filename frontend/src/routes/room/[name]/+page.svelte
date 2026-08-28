@@ -11,7 +11,7 @@
 	let { data } = $props();
 	let inputValue = $state('');
 	let chatContainer: HTMLDivElement;
-	let toasts = $state<{ id: number; message: string }[]>([]);
+	let toasts = $state<{ id: number; message: string }[]>([]); 
 	let toastId = 0;
 
 	function addToast(msg: string) {
