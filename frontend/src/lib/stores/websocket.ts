@@ -28,6 +28,7 @@ export function connectToRoom(room: string, username: string) {
 				break;
 
 			case 'chat':
+				if (data.username === currentUsername) break;
 				messages.update((msgs) => [
 					...msgs,
 					{

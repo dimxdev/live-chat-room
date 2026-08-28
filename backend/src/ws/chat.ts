@@ -13,6 +13,7 @@ type Connection = {
 
 const roomConnections = new Map<string, Connection[]>();
 const typingUsers = new Map<string, Set<string>>();
+const wsConnId = new WeakMap<object, number>();
 
 function broadcast(room: string, message: object, excludeId?: number) {
 	const conns = roomConnections.get(room);
@@ -46,8 +47,7 @@ export const chatWs = new Elysia()
 		open(ws) {
 			const { username, room } = ws.data.query;
 			const connId = ++connectionId;
-
-			(ws as any)._connId = connId;
+			wsConnId.set(ws, connId);
 
 			if (!roomConnections.has(room)) {
 				roomConnections.set(room, []);
@@ -71,7 +71,7 @@ export const chatWs = new Elysia()
 		},
 		async message(ws, data) {
 			const { username, room } = ws.data.query;
-			const connId = (ws as any)._connId as number;
+			const connId = wsConnId.get(ws) ?? -1;
 
 			if (data.type === 'chat' && data.content) {
 				const now = new Date().toISOString();
@@ -179,7 +179,7 @@ export const chatWs = new Elysia()
 		},
 		close(ws) {
 			const { username, room } = ws.data.query;
-			const connId = (ws as any)._connId as number;
+			const connId = wsConnId.get(ws) ?? -1;
 
 			const conns = roomConnections.get(room);
 			if (conns) {

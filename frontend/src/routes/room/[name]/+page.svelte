@@ -45,12 +45,6 @@
 		sendTyping(true);
 	}
 
-	function handleKeydown(e: KeyboardEvent) {
-		if (e.key === 'Enter' && !e.shiftKey) {
-			e.preventDefault();
-			handleSend();
-		}
-	}
 
 	let prevMessageCount = 0;
 
@@ -177,7 +171,6 @@
 						type="text"
 						bind:value={inputValue}
 						oninput={handleInput}
-						onkeydown={handleKeydown}
 						placeholder="Ketik pesan..."
 						class="flex-1 px-4 py-3 rounded-2xl border-2 border-ink-navy/20 focus:border-grape focus:outline-none focus-visible:ring-2 focus-visible:ring-grape/50 text-sm transition-colors"
 					/>

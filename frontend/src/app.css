@@ -68,6 +68,10 @@ h1, h2, h3, h4, h5, h6 {
 	color: rgba(224, 224, 240, 0.3) !important;
 }
 
+:root.dark .text-ink-navy\/50 {
+	color: rgba(224, 224, 240, 0.5) !important;
+}
+
 :root.dark .text-ink-navy\/70 {
 	color: rgba(224, 224, 240, 0.7) !important;
 }
