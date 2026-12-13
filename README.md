@@ -16,6 +16,16 @@
 
 ---
 
+## Tampilan
+
+<p align="center">
+  <img src="docs/screenshots/chatngobrol-1.webp" width="100%" alt="ChatNgobrol" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/chatngobrol-2.webp" width="49%" alt="ChatNgobrol" />
+  <img src="docs/screenshots/chatngobrol-3.webp" width="49%" alt="ChatNgobrol" />
+</p>
+
 ## Apa sih ChatNgobrol?
 
 ChatNgobrol adalah web app **chat room realtime** yang dibangun dari nol pakai stack modern. Masuk room, kasih nama kamu, langsung ngobrol — tanpa register, tanpa login, tanpa ribet.
